@@ -39,6 +39,54 @@ becomes:
 - [x] Finished task
 ```
 
+Nested task blocks are moved together. A completed parent with an active child is left in place:
+
+```markdown
+- [ ] Prepare release
+- [x] Update documentation
+  - [x] Add installation notes
+  - [x] Add settings section
+- [x] Review pull request
+  - [ ] Check mobile behavior
+- [ ] Publish release
+```
+
+becomes:
+
+```markdown
+- [ ] Prepare release
+- [x] Review pull request
+  - [ ] Check mobile behavior
+- [ ] Publish release
+
+- [x] Update documentation
+  - [x] Add installation notes
+  - [x] Add settings section
+```
+
+When the note already ends with completed tasks, newly completed blocks are inserted above that existing completed-task tail:
+
+```markdown
+- [ ] Plan next version
+- [x] Write changelog
+- [ ] Check translations
+
+- [x] Older completed task
+- [x] Another older completed task
+```
+
+becomes:
+
+```markdown
+- [ ] Plan next version
+- [ ] Check translations
+
+- [x] Write changelog
+
+- [x] Older completed task
+- [x] Another older completed task
+```
+
 The plugin edits the current Markdown editor content directly. If you are using it on important notes, keep Obsidian file recovery, Sync version history, or Git available.
 
 ## Settings
