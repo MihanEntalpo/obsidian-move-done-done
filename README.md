@@ -198,8 +198,8 @@ The build creates `main.js`. It is ignored by git because GitHub Releases attach
 For a public release, create a Git tag that exactly matches the version in `manifest.json`, for example:
 
 ```sh
-git tag 0.1.1
-git push origin 0.1.1
+git tag 0.1.2
+git push origin 0.1.2
 ```
 
 The release workflow builds the plugin, runs tests, and uploads:
@@ -207,7 +207,6 @@ The release workflow builds the plugin, runs tests, and uploads:
 - `main.js`
 - `manifest.json`
 - `styles.css`
-- `move-done-down.zip`
 
 Obsidian installs plugin files from GitHub release assets, not from the source tree.
 

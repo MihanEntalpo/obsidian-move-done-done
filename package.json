@@ -1,6 +1,6 @@
 {
 	"name": "move-done-down",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "Obsidian plugin that moves completed top-level task blocks down before the completed-task tail.",
 	"main": "main.js",
 	"scripts": {
@@ -13,7 +13,6 @@
 	"devDependencies": {
 		"@eslint/js": "^9.30.0",
 		"@types/node": "^26.0.1",
-		"builtin-modules": "^5.0.0",
 		"esbuild": "^0.25.5",
 		"eslint": "^9.30.0",
 		"obsidian": "^1.13.1",

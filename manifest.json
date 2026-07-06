@@ -1,7 +1,7 @@
 {
 	"id": "move-done-down",
 	"name": "Move Done Down",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"minAppVersion": "1.5.0",
 	"description": "Move completed top-level Markdown task blocks down before the completed-task tail.",
 	"author": "Mihanentalpo@yandex.ru",

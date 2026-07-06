@@ -1,4 +1,4 @@
-import { getLanguage } from "obsidian";
+import { moment } from "obsidian";
 
 const translations = {
 	en: {
@@ -118,7 +118,7 @@ function getSupportedLanguage(language: string): Language {
 export function t(
 	key: TranslationKey,
 	params: Record<string, string | number> = {},
-	language = getLanguage(),
+	language = moment.locale(),
 ): string {
 	const dictionary = translations[getSupportedLanguage(language)];
 	let value: string = dictionary[key] ?? translations.en[key];

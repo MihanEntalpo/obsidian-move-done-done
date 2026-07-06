@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.1.2
+
+- Prepare the release for publication.
+
 ## 0.1.1
 
-- Prepare release metadata for publication.
+- Update release metadata.
 
 ## 0.1.0
 
