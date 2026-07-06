@@ -1,6 +1,6 @@
 {
 	"name": "move-done-down",
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"description": "Obsidian plugin that moves completed top-level task blocks down before the completed-task tail.",
 	"main": "main.js",
 	"scripts": {
